@@ -1,0 +1,40 @@
+{
+  "variantName": "columns-content",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2025-12-19T15:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "WKND Trendsetters homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "content-layout",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "text + button in 2 columns",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "text and CTA layouts",
+      "heading with button arrangements",
+      "two-column content splits"
+    ],
+    "notSuitableFor": [
+      "image galleries",
+      "complex multi-column layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/content/index"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2025-12-19T15:58:00.000Z"
+  }
+}

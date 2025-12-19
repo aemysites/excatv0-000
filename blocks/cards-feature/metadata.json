@@ -1,0 +1,42 @@
+{
+  "variantName": "cards-feature",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2025-12-19T15:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "WKND Trendsetters homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "feature-list",
+    "imagePattern": "icon"
+  },
+  "contentPattern": {
+    "structure": "icon + short text",
+    "buttonCount": 0,
+    "imageCount": 8
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "feature lists with icons",
+      "service offerings",
+      "benefit highlights",
+      "icon-based content grids"
+    ],
+    "notSuitableFor": [
+      "photo galleries",
+      "product listings with detailed descriptions",
+      "text-heavy content"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/content/index"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2025-12-19T15:58:00.000Z"
+  }
+}
