@@ -1,0 +1,40 @@
+{
+  "variantName": "tabs-content",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2025-12-19T15:58:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "WKND Trendsetters homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "purpose": "content-switcher",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "tab navigation + content panels",
+    "buttonCount": 3,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "content organization with tabs",
+      "multi-view content sections",
+      "switchable content displays"
+    ],
+    "notSuitableFor": [
+      "simple linear content",
+      "single-view sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/content/index"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2025-12-19T15:58:00.000Z"
+  }
+}
